@@ -1,0 +1,6 @@
+# Output files
+RuleNames-*.txt
+
+# Windows
+Thumbs.db
+desktop.ini
